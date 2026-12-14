@@ -11,7 +11,7 @@
 <div id="header_wrap" class="outer">
     <header class="inner">
 
-        <h1 id="project_title">Word-Clock</h1>
+        <h1 id="project_title">Wordclock</h1>
         <h2 id="project_tagline">Word-Clock Gadget der SPE Karlsruhe</h2>
         <h3 id="project_tagline">Work in Progress</h3>
     </header>
@@ -48,27 +48,33 @@
       <p>
          Nach dem Einloggen kann über den Username, der nun anstelle von Login in der oberen Zeile steht, „My API keys“ ausgewählt werden. Den API Key sollte aufgeschrieben werden, da er später beim Konfigurieren der Wordclock benötigt wird. </p>
 
-      <h2>Libraries</h2>
-      <p>Nun müssen noch einige Libraries installiert werden. Dafür muss in der linken Seitenleiste das Büchersymbol ausgewählt werden. Es sollte sich nun der Library Manager öffnen. Achte darauf, die Version zu laden, welche auf den Bildern zu erkennen ist</p>
+        <h2>Board</h2>  
+        <p>Unter "File" -> "Preferences" -> "Additional boards manager URLs:" muss folgender Link eingetragen werden: "https://jihulab.com/esp-mirror/espressif/arduino-esp32.git"</p>
+        <p align="center">
+        <img src=" " width ="600" alt="Board Manager">
+        </p>
+        
+        <h2>Libraries</h2>
+        <p>Nun müssen noch einige Libraries installiert werden. Dafür muss in der linken Seitenleiste das Büchersymbol ausgewählt werden. Es sollte sich nun der Library Manager öffnen. Achte darauf, die Version zu laden, welche auf den Bildern zu erkennen ist</p>
         
         <p align="center">
-        <img src="assets/images/programming/Libraries_1.png" width ="600" alt="Libraries Bild 1">
+        <img src="assets/images/programming/" width ="600" alt="Libraries Bild 1">
         </p>
         <p align="center">
-        <img src="assets/images/programming/Libraries_2.png" width ="600" alt="Libraries Bild 2">
+        <img src="assets/images/programming/" width ="600" alt="Libraries Bild 2">
         </p>
-      <p>Wir benötigen diese Bibliotheken, da der Code Befehle verwendet, die in diesen Bibliotheken hinterlegt sind. Das macht die Programmierung einfacher und erspart viel Arbeit, da nicht jede Funktion selbst geschrieben werden muss.</p>  
+        <p>Wir benötigen diese Bibliotheken, da der Code Befehle verwendet, die in diesen Bibliotheken hinterlegt sind. Das macht die Programmierung einfacher und erspart viel Arbeit, da nicht jede Funktion selbst geschrieben werden muss.</p>  
         
-      <h2>Code hochladen</h2>
+        <h2>Code hochladen</h2>
         <p>Ist dies erledigt muss nun der Code auf den Arduino hochgeladen werden. Hierfür muss zunächst die korrekte ESp32 Core installiert werden. Über Werkzeuge > Board > Boardverwalter kann nun in der Suchleiste „esp32“ eingetragen werden. Bei „esp32 by Espressif Systemsder“ muss die Version 2.0.14 ausgewählt und installiert werden.</p>
         <p align="center">
-        <img src="assets/images/programming/Boardverwalter.PNG" alt="Boardverwalter">
+        <img src="assets/images/programming/" alt="Boardverwalter">
         </p>
         <p>Nun kann der Arduino über den USB-C-Anschluss mit dem Laptop verbunden werden. Anschließend muss nun der richtige Port und das richtige Board eingestellt werden. In der Arduino Software kann dies in der oberen Leiste unter „select Board“ und anschließend unter „Select other board und port“ eingestellt werden.</p>
         <p align="center">
-        <img src="assets/images/programming/select_board.png" alt="Boardauswahl">
+        <img src="assets/images/programming/" alt="Boardauswahl">
         </p>
-      <p>Wie in dem Bild zu sehen ist, muss in der Suchleiste nach „Arduino Nano ESP32“ gesucht werden. Hierbei ist es wichtig darauf zu achten, dass das Board „Arduino Nano ESP32-esp32“ ausgewählt wird. Unter Ports wird einfach der angezeigte Port ausgewählt. Nun kann der Code über den Pfeil auf türkisem Hintergrund hochgeladen werden. Das kann eine Weile dauern, da die ArduinoIDE den Code zunächst auf Fehler untersucht und dann in eine für den ESP verständliche Sprache übersetzt. Diesen Vorgang nennt man "Kompilierung".</p>
+      <p>Wie in dem Bild zu sehen ist, muss in der Suchleiste nach „XIAO“ gesucht werden. Hierbei ist es wichtig darauf zu achten, dass das Board „XIAO_ESP32C3“ ausgewählt wird. Unter Ports wird einfach der angezeigte Port ausgewählt. Nun kann der Code über den Pfeil auf türkisem Hintergrund hochgeladen werden. Das kann eine Weile dauern, da die ArduinoIDE den Code zunächst auf Fehler untersucht und dann in eine für den ESP verständliche Sprache übersetzt. Diesen Vorgang nennt man "Kompilierung".</p>
       
 
         <div id="navigation">
